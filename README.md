@@ -40,4 +40,4 @@ The included 12-risk registry example produces an average score of 13.92, with 4
 
 ## Scope and limitations
 
-Development was AI-assisted; the sample data is synthetic. This is a triage visualization, not a probability model, formal certification, or risk acceptance decision. In a real program, define the ratings and assessment horizon with stakeholders, record rationale and evidence, distinguish inherent from residual risk, and follow your organization's approval and review process.
+The sample data is synthetic. This is a triage visualization, not a probability model, formal certification, or risk acceptance decision. In a real program, define the ratings and assessment horizon with stakeholders, record rationale and evidence, distinguish inherent from residual risk, and follow your organization's approval and review process.
