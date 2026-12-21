@@ -1,0 +1,13 @@
+risk_id,title,likelihood,impact,owner,score,band
+AI-001,Sensitive data exposure,4,5,Privacy Lead,20,Critical
+AI-002,Unauthorized agent actions,4,5,Security Lead,20,Critical
+AI-003,Inaccurate generated responses,4,4,AI Product Owner,16,Critical
+AI-004,Untrusted content influences agent,4,4,Application Security Lead,16,Critical
+AI-005,Insufficient human oversight,3,5,AI Governance Lead,15,High
+AI-006,Unequal service outcomes,3,5,Responsible AI Lead,15,High
+AI-008,Incomplete audit evidence,3,4,GRC Lead,12,High
+AI-009,Third-party provider disruption,3,4,Vendor Risk Lead,12,High
+AI-010,Intellectual property misuse,3,4,Legal Lead,12,High
+AI-007,Unapproved model or policy drift,4,3,ML Operations Lead,12,High
+AI-011,Excessive data retention,3,3,Data Governance Lead,9,Moderate
+AI-012,Insufficient incident response,2,4,Incident Response Lead,8,Moderate

@@ -1,0 +1,184 @@
+{
+  "schema_version": "1.0",
+  "formula": "likelihood * impact",
+  "risk_count": 12,
+  "average_score": 13.916666666666666,
+  "band_thresholds": {
+    "Low": 4,
+    "Moderate": 9,
+    "High": 15,
+    "Critical": 25
+  },
+  "band_counts": {
+    "Low": 0,
+    "Moderate": 2,
+    "High": 6,
+    "Critical": 4
+  },
+  "matrix": {
+    "1": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    },
+    "2": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [
+        "AI-012"
+      ],
+      "5": []
+    },
+    "3": {
+      "1": [],
+      "2": [],
+      "3": [
+        "AI-011"
+      ],
+      "4": [
+        "AI-008",
+        "AI-009",
+        "AI-010"
+      ],
+      "5": [
+        "AI-005",
+        "AI-006"
+      ]
+    },
+    "4": {
+      "1": [],
+      "2": [],
+      "3": [
+        "AI-007"
+      ],
+      "4": [
+        "AI-003",
+        "AI-004"
+      ],
+      "5": [
+        "AI-001",
+        "AI-002"
+      ]
+    },
+    "5": {
+      "1": [],
+      "2": [],
+      "3": [],
+      "4": [],
+      "5": []
+    }
+  },
+  "risks": [
+    {
+      "risk_id": "AI-001",
+      "title": "Sensitive data exposure",
+      "likelihood": 4,
+      "impact": 5,
+      "owner": "Privacy Lead",
+      "score": 20,
+      "band": "Critical"
+    },
+    {
+      "risk_id": "AI-002",
+      "title": "Unauthorized agent actions",
+      "likelihood": 4,
+      "impact": 5,
+      "owner": "Security Lead",
+      "score": 20,
+      "band": "Critical"
+    },
+    {
+      "risk_id": "AI-003",
+      "title": "Inaccurate generated responses",
+      "likelihood": 4,
+      "impact": 4,
+      "owner": "AI Product Owner",
+      "score": 16,
+      "band": "Critical"
+    },
+    {
+      "risk_id": "AI-004",
+      "title": "Untrusted content influences agent",
+      "likelihood": 4,
+      "impact": 4,
+      "owner": "Application Security Lead",
+      "score": 16,
+      "band": "Critical"
+    },
+    {
+      "risk_id": "AI-005",
+      "title": "Insufficient human oversight",
+      "likelihood": 3,
+      "impact": 5,
+      "owner": "AI Governance Lead",
+      "score": 15,
+      "band": "High"
+    },
+    {
+      "risk_id": "AI-006",
+      "title": "Unequal service outcomes",
+      "likelihood": 3,
+      "impact": 5,
+      "owner": "Responsible AI Lead",
+      "score": 15,
+      "band": "High"
+    },
+    {
+      "risk_id": "AI-008",
+      "title": "Incomplete audit evidence",
+      "likelihood": 3,
+      "impact": 4,
+      "owner": "GRC Lead",
+      "score": 12,
+      "band": "High"
+    },
+    {
+      "risk_id": "AI-009",
+      "title": "Third-party provider disruption",
+      "likelihood": 3,
+      "impact": 4,
+      "owner": "Vendor Risk Lead",
+      "score": 12,
+      "band": "High"
+    },
+    {
+      "risk_id": "AI-010",
+      "title": "Intellectual property misuse",
+      "likelihood": 3,
+      "impact": 4,
+      "owner": "Legal Lead",
+      "score": 12,
+      "band": "High"
+    },
+    {
+      "risk_id": "AI-007",
+      "title": "Unapproved model or policy drift",
+      "likelihood": 4,
+      "impact": 3,
+      "owner": "ML Operations Lead",
+      "score": 12,
+      "band": "High"
+    },
+    {
+      "risk_id": "AI-011",
+      "title": "Excessive data retention",
+      "likelihood": 3,
+      "impact": 3,
+      "owner": "Data Governance Lead",
+      "score": 9,
+      "band": "Moderate"
+    },
+    {
+      "risk_id": "AI-012",
+      "title": "Insufficient incident response",
+      "likelihood": 2,
+      "impact": 4,
+      "owner": "Incident Response Lead",
+      "score": 8,
+      "band": "Moderate"
+    }
+  ]
+}
