@@ -1,5 +1,8 @@
 # AI Risk Assessment Matrix Generator
 
+[![Verify matrix](https://github.com/Joieux/ai-risk-matrix-portfolio/actions/workflows/verify.yml/badge.svg)](https://github.com/Joieux/ai-risk-matrix-portfolio/actions/workflows/verify.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-155142.svg)](LICENSE)
+
 Turn a CSV risk register into a 5×5, color-coded heatmap and a prioritized assessment in one command. The included example contains twelve fictional AI risk records. All inputs and outputs are local; this standalone tool never uploads the input.
 
 ![Example heatmap generated from 12 synthetic AI risks](examples/demo/risk_matrix.png)
