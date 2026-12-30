@@ -4,6 +4,8 @@ Turn a CSV risk register into a 5×5, color-coded heatmap and a prioritized asse
 
 ![Example heatmap generated from 12 synthetic AI risks](examples/demo/risk_matrix.png)
 
+![Workflow overview from CSV risk register to heatmap, prioritized CSV, and JSON outputs](docs/screenshots/workflow-preview.svg)
+
 ## Run locally
 
 Requires Python 3.11 or newer. Tested on 3.13.

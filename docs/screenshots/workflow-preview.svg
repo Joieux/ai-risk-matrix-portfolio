@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs><style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;} .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;}</style></defs>
+  <rect width="1200" height="320" fill="#F6F7F4"/>
+  <rect width="1200" height="72" fill="#0F2537"/>
+  <text x="44" y="30" fill="#7DD3C0" font-size="11" font-weight="700" letter-spacing="1.4">STANDALONE PYTHON CLI  ·  LOCAL &amp; DETERMINISTIC</text>
+  <text x="44" y="56" fill="#FFFFFF" font-size="22" font-weight="700">CSV Risk Register to Audit-Ready Outputs in One Command</text>
+
+  <rect x="44" y="96" width="250" height="176" rx="12" fill="#FFFFFF" stroke="#D5DDD8" stroke-width="1.2"/>
+  <text x="66" y="126" fill="#0E3A5D" font-size="11" font-weight="700" letter-spacing="0.8">1. INPUT CSV</text>
+  <text x="66" y="154" fill="#101E26" font-size="14" font-weight="700" class="mono">ai_risks.csv</text>
+  <text x="66" y="182" fill="#51636C" font-size="12">Required headers:</text>
+  <text x="66" y="202" fill="#3A4C55" font-size="11" class="mono">risk_id, title</text>
+  <text x="66" y="220" fill="#3A4C55" font-size="11" class="mono">likelihood, impact</text>
+  <text x="66" y="238" fill="#3A4C55" font-size="11" class="mono">owner</text>
+
+  <text x="314" y="190" fill="#51636C" font-size="22" text-anchor="middle">&#8594;</text>
+
+  <rect x="334" y="96" width="250" height="176" rx="12" fill="#FFFFFF" stroke="#B8DCCF" stroke-width="1.4"/>
+  <text x="356" y="126" fill="#155142" font-size="11" font-weight="700" letter-spacing="0.8">2. VALIDATE &amp; SCORE</text>
+  <text x="356" y="154" fill="#101E26" font-size="14" font-weight="700" class="mono">risk_matrix.py</text>
+  <text x="356" y="184" fill="#3A4C55" font-size="12">Unique IDs, 1-5 integer bounds</text>
+  <text x="356" y="206" fill="#3A4C55" font-size="12">Score = Likelihood x Impact</text>
+  <text x="356" y="228" fill="#3A4C55" font-size="12">Bands: Low, Mod, High, Critical</text>
+  <text x="356" y="250" fill="#155142" font-size="11" font-weight="700">12 risks  ·  13.92 avg score</text>
+
+  <text x="604" y="190" fill="#51636C" font-size="22" text-anchor="middle">&#8594;</text>
+
+  <rect x="624" y="96" width="532" height="176" rx="12" fill="#FFFFFF" stroke="#D5DDD8" stroke-width="1.2"/>
+  <text x="646" y="126" fill="#9A4E1C" font-size="11" font-weight="700" letter-spacing="0.8">3. THREE DETERMINISTIC OUTPUTS</text>
+  <rect x="646" y="142" width="488" height="34" rx="6" fill="#E6F4EF"/>
+  <text x="662" y="164" fill="#155142" font-size="12" font-weight="700" class="mono">risk_matrix.png</text>
+  <text x="840" y="164" fill="#3A4C55" font-size="12">1,650 x 1,275 color-coded 5x5 heatmap</text>
+
+  <rect x="646" y="184" width="488" height="34" rx="6" fill="#E3EEF7"/>
+  <text x="662" y="206" fill="#0E3A5D" font-size="12" font-weight="700" class="mono">prioritized_risks.csv</text>
+  <text x="840" y="206" fill="#3A4C55" font-size="12">Ranked CSV (formula-escaped safely)</text>
+
+  <rect x="646" y="226" width="488" height="34" rx="6" fill="#FDF1E6"/>
+  <text x="662" y="248" fill="#9A4E1C" font-size="12" font-weight="700" class="mono">risk_matrix.json</text>
+  <text x="840" y="248" fill="#3A4C55" font-size="12">Full counts, rules &amp; cell traceability</text>
+
+  <text x="44" y="300" fill="#51636C" font-size="11">100% local processing  ·  Zero uploads  ·  Verified in GitHub Actions (verify.yml)</text>
+</svg>
